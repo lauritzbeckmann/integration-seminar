@@ -1,0 +1,19 @@
+name: malaria_scanner
+description: Minimale On-Device-Pipeline - Blutausstrich segmentieren + Malaria diagnostizieren.
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  image_picker: ^1.0.0      # Galerie-Zugriff
+  tflite_flutter: ^0.11.0   # TFLite-Inferenz on-device
+  image: ^4.1.0             # Bild dekodieren / resizen / Rechtecke zeichnen
+
+flutter:
+  assets:
+    - assets/models/segmentation.tflite
+    - assets/models/diagnosis.tflite
